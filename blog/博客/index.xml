@@ -531,9 +531,9 @@
 &lt;p>此章为2024.4新添加内容&lt;/p>
 &lt;/blockquote>
 &lt;p>这是一个vercel加速节点，使用是会自动解析至附近可用节点，尽可能的选择优质节点。&lt;/p>
-&lt;p>&lt;strong>食用方法&lt;/strong>：将原来解析至 &lt;code>cname.vercel.com&lt;/code> 改为 &lt;code>vercel.cdn.yt-blog.top&lt;/code>（CNAME记录）&lt;/p>
+&lt;p>&lt;strong>食用方法&lt;/strong>：将原来解析至 &lt;code>cname.vercel.com&lt;/code> 改为 &lt;code>vercel.cdn.fgx0.cn&lt;/code>（CNAME记录）&lt;/p>
 &lt;blockquote>
-&lt;p>由&lt;a href="https://www.yt-blog.top/">Fgaoxing&lt;/a>提供，原文链接：&lt;a href="https://www.yt-blog.top/9952/">【推一下Vercel加速节点】&lt;/a>&lt;/p>
+&lt;p>由&lt;a href="https://blog.fgx0.cn/">Fgaoxing&lt;/a>提供，原文链接：&lt;a href="https://blog.fgx0.cn/9952/">【推一下Vercel加速节点】&lt;/a>&lt;/p>
 &lt;/blockquote>
 &lt;h2 id="图片压缩">图片压缩&lt;/h2>
 &lt;p>在我们的博客中，最消耗流量的应该就是图片了。所以为了提升加载速度，对图片的压缩非常重要。&lt;/p>
